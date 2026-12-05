@@ -1,0 +1,1176 @@
+<!-- ... existing code ... -->
+    <title>Clone Path: Apple Quest | Playable Game & Logiscool Scoolcode Showcase</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1020',
+                            slate: '#0F172A',
+                            card: '#131C31',
+                            border: '#1E293B',
+                            cyan: '#06B6D4',
+                            lime: '#84CC16',
+                            amber: '#F59E0B',
+                            coral: '#F43F5E',
+                            purple: '#8B5CF6'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 3.5s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2.4s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 18px rgba(132, 204, 22, 0.4)' },
+                            '50%': { boxShadow: '0 0 34px rgba(132, 204, 22, 0.85)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-slate-100 antialiased selection:bg-brand-cyan selection:text-slate-950 overflow-x-hidden">
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-dark/90 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-cyan via-blue-500 to-brand-purple flex items-center justify-center shadow-lg shadow-brand-cyan/25 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-code-branch text-white text-lg"></i>
+                </div>
+                <div>
+                    <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-white block leading-none">
+                        Clone Path<span class="text-brand-cyan">: Apple Quest</span>
+                    </span>
+                    <span class="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                        Logiscool • Scoolcode Arcade
+                    </span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
+                <a href="#play-simulator" class="text-brand-lime hover:text-lime-300 transition-colors flex items-center gap-1.5">
+                    <i class="fa-solid fa-gamepad"></i> Play On Website
+                </a>
+                <a href="#how-it-works" class="hover:text-brand-cyan transition-colors">Game Rules</a>
+                <a href="#coding-logic" class="hover:text-brand-cyan transition-colors">Scoolcode Logic</a>
+            </nav>
+
+            <!-- Top Launch Button -->
+            <a href="https://scoolcode.com/ide/6b0abb2bf31a91b8293d5a91?origin=https%3A%2F%2Fmy.logiscool.com%2Fapp%2Fproject%2F6b0abb2bf31a91b8293d5a91"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2.5 sm:px-5 sm:py-2.5 rounded-2xl bg-gradient-to-r from-brand-lime to-emerald-400 hover:from-lime-300 hover:to-emerald-300 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-brand-lime/25 hover:scale-105 active:scale-95 transition-all">
+                <i class="fa-solid fa-up-right-from-square"></i>
+                <span>Launch in Scoolcode</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Compact Hero Header -->
+    <section class="relative pt-10 pb-10 sm:pt-14 sm:pb-12 overflow-hidden">
+        <div class="pointer-events-none absolute -top-20 left-1/3 w-96 h-96 bg-brand-cyan/15 rounded-full blur-3xl"></div>
+        <div class="pointer-events-none absolute top-10 right-1/4 w-80 h-80 bg-brand-purple/15 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-card border border-brand-border text-brand-cyan text-xs font-mono font-bold uppercase tracking-wider mb-5">
+                <span class="w-2 h-2 rounded-full bg-brand-lime animate-ping"></span>
+                <span>Logiscool Scoolcode Game • Playable Web Edition</span>
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08] mb-4">
+                Type Numbers. <span class="text-brand-cyan">Spawn Clones.</span> <br class="hidden sm:inline">
+                Branch Left &amp; Capture the <span class="text-brand-coral">Apple!</span>
+            </h1>
+
+            <p class="text-sm sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed mb-7">
+                Enter numbers in order to make your character (<strong class="text-white">"The Bad"</strong>) create clones and climb upward. Enter a <strong class="text-brand-amber">smaller number than your previous one</strong> to shift left and launch a new clone line toward the apple for <strong class="text-brand-lime">+100 points</strong>!
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                <a href="#play-simulator"
+                   class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-brand-cyan hover:bg-cyan-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-brand-cyan/25 hover:scale-105 transition-all">
+                    <i class="fa-solid fa-play"></i>
+                    <span>Play Game Right Here</span>
+                </a>
+                <a href="https://scoolcode.com/ide/6b0abb2bf31a91b8293d5a91?origin=https%3A%2F%2Fmy.logiscool.com%2Fapp%2Fproject%2F6b0abb2bf31a91b8293d5a91"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-brand-card hover:bg-slate-800 border border-brand-border text-white font-bold text-sm sm:text-base transition-all">
+                    <i class="fa-solid fa-code text-brand-lime"></i>
+                    <span>Open Original Scoolcode Project</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL PLAYABLE ARCADE SIMULATOR SECTION -->
+    <section id="play-simulator" class="pb-16 sm:pb-24 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Arcade Cabinet Container -->
+            <div class="rounded-3xl bg-brand-slate border-2 border-brand-border shadow-2xl overflow-hidden">
+
+                <!-- Top Arcade Scoreboard & Level Bar -->
+                <div class="bg-brand-card border-b border-brand-border px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+                    <!-- Score & High Score Badges -->
+                    <div class="flex items-center gap-3 sm:gap-5">
+                        <div class="px-3.5 py-2 rounded-2xl bg-brand-dark border border-slate-800">
+                            <span class="block text-[10px] font-mono uppercase tracking-wider text-slate-400">Score</span>
+                            <span id="hud-score" class="font-mono font-extrabold text-xl sm:text-2xl text-brand-lime">0</span>
+                        </div>
+                        <div class="px-3.5 py-2 rounded-2xl bg-brand-dark border border-slate-800">
+                            <span class="block text-[10px] font-mono uppercase tracking-wider text-slate-400">High Score</span>
+                            <span id="hud-highscore" class="font-mono font-extrabold text-xl sm:text-2xl text-brand-amber">0</span>
+                        </div>
+                        <div class="hidden sm:block px-3.5 py-2 rounded-2xl bg-brand-dark border border-slate-800">
+                            <span class="block text-[10px] font-mono uppercase tracking-wider text-slate-400">Clones</span>
+                            <span id="hud-clones" class="font-mono font-extrabold text-xl sm:text-2xl text-brand-cyan">0</span>
+                        </div>
+                    </div>
+
+                    <!-- Level Selector Pills -->
+                    <div class="flex items-center gap-1.5 bg-brand-dark p-1.5 rounded-2xl border border-slate-800 overflow-x-auto max-w-full">
+                        <button type="button" onclick="selectLevel(0)" id="lvl-btn-0" class="lvl-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Lvl 1: Classic
+                        </button>
+                        <button type="button" onclick="selectLevel(1)" id="lvl-btn-1" class="lvl-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Lvl 2: Left Branch
+                        </button>
+                        <button type="button" onclick="selectLevel(2)" id="lvl-btn-2" class="lvl-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Lvl 3: Zig-Zag Maze
+                        </button>
+                        <button type="button" onclick="selectLevel(3)" id="lvl-btn-3" class="lvl-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer">
+                            Endless Mode
+                        </button>
+                    </div>
+
+                    <!-- Sound & Action Buttons -->
+                    <div class="flex items-center gap-2">
+                        <button type="button" id="sound-toggle" onclick="toggleSound()" title="Toggle Arcade Sound"
+                                class="w-10 h-10 rounded-xl bg-brand-dark hover:bg-slate-800 border border-slate-700 text-brand-cyan flex items-center justify-center transition-colors cursor-pointer">
+                            <i id="sound-icon" class="fa-solid fa-volume-high"></i>
+                        </button>
+                        <button type="button" onclick="runAutoDemo()"
+                                class="px-3.5 py-2.5 rounded-xl bg-brand-purple/20 hover:bg-brand-purple/30 border border-brand-purple/50 text-purple-200 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>Hint / Demo</span>
+                        </button>
+                        <button type="button" onclick="resetCurrentLevel()"
+                                class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                            <i class="fa-solid fa-rotate-left"></i>
+                            <span>Reset</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Game Grid: Left Canvas Arena + Right Number Controller -->
+                <div class="grid lg:grid-cols-12">
+
+                    <!-- Interactive Game Canvas (7 Columns) -->
+                    <div class="lg:col-span-7 p-4 sm:p-6 bg-brand-dark/70 border-b lg:border-b-0 lg:border-r border-brand-border flex flex-col">
+                        <div class="flex items-center justify-between text-xs font-mono text-slate-400 mb-3">
+                            <span id="level-title-badge" class="text-brand-cyan font-bold">LEVEL 1: CLASSIC APPLE REACH</span>
+                            <span id="moves-left-badge" class="bg-slate-900 px-2.5 py-1 rounded-lg border border-slate-800">Moves Left: 8</span>
+                        </div>
+
+                        <!-- Responsive Canvas Wrapper -->
+                        <div id="canvas-container" class="relative w-full h-[380px] sm:h-[460px] rounded-2xl bg-[#070B14] border-2 border-slate-800 overflow-hidden shadow-inner">
+                            <canvas id="arcadeCanvas" class="w-full h-full block"></canvas>
+
+                            <!-- Level Complete Overlay -->
+                            <div id="win-modal" class="hidden absolute inset-0 bg-slate-950/85 backdrop-blur-md flex flex-col items-center justify-center p-6 text-center z-20">
+                                <div class="w-16 h-16 rounded-3xl bg-brand-lime/20 border-2 border-brand-lime text-brand-lime flex items-center justify-center text-3xl mb-3 animate-bounce">
+                                    🍎
+                                </div>
+                                <h3 class="font-display text-3xl font-bold text-white mb-1">Apple Captured!</h3>
+                                <div class="inline-block px-4 py-1 rounded-full bg-brand-amber/20 border border-brand-amber/40 text-brand-amber font-mono font-extrabold text-lg mb-3">
+                                    +100 POINTS!
+                                </div>
+                                <p id="win-summary" class="text-slate-300 text-sm max-w-sm mb-6">
+                                    Your clone line successfully climbed to the apple!
+                                </p>
+                                <div class="flex flex-wrap justify-center gap-3">
+                                    <button type="button" onclick="nextLevel()"
+                                            class="px-6 py-3 rounded-2xl bg-brand-lime hover:bg-lime-300 text-slate-950 font-extrabold text-sm shadow-lg shadow-brand-lime/25 transition-all cursor-pointer">
+                                        Next Level <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                                    </button>
+                                    <a href="https://scoolcode.com/ide/6b0abb2bf31a91b8293d5a91?origin=https%3A%2F%2Fmy.logiscool.com%2Fapp%2Fproject%2F6b0abb2bf31a91b8293d5a91"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       class="px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition-all">
+                                        Open in Scoolcode
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Out of Moves Overlay -->
+                            <div id="fail-modal" class="hidden absolute inset-0 bg-slate-950/85 backdrop-blur-md flex flex-col items-center justify-center p-6 text-center z-20">
+                                <div class="w-14 h-14 rounded-2xl bg-brand-coral/20 border border-brand-coral text-brand-coral flex items-center justify-center text-2xl mb-3">
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </div>
+                                <h3 class="font-display text-2xl font-bold text-white mb-2">Path Missed the Apple!</h3>
+                                <p id="fail-reason" class="text-slate-300 text-sm max-w-sm mb-5">
+                                    Remember: enter a smaller number than your previous number to shift left and start a new line toward the apple!
+                                </p>
+                                <div class="flex gap-3">
+                                    <button type="button" onclick="resetCurrentLevel()"
+                                            class="px-6 py-3 rounded-2xl bg-brand-cyan hover:bg-cyan-400 text-slate-950 font-extrabold text-sm cursor-pointer">
+                                        <i class="fa-solid fa-rotate-left mr-1.5"></i> Try Again
+                                    </button>
+                                    <button type="button" onclick="runAutoDemo()"
+                                            class="px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 text-purple-300 font-bold text-sm cursor-pointer">
+                                        Show Solution
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Legend -->
+                        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-slate-400 px-1">
+                            <div class="flex items-center gap-4">
+                                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-brand-cyan inline-block"></span> Spawned Clone</span>
+                                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-brand-lime inline-block"></span> Active "Bad" Head</span>
+                                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-brand-coral inline-block"></span> Apple (+100)</span>
+                            </div>
+                            <span class="font-mono text-slate-500">Keyboard 1-9 supported</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Control Deck (5 Columns) -->
+                    <div class="lg:col-span-5 p-5 sm:p-6 bg-brand-card flex flex-col justify-between gap-5">
+                        <div>
+                            <!-- Live Rule Status Banner -->
+                            <div id="status-banner" class="p-3.5 rounded-2xl bg-brand-dark border border-slate-800 text-xs sm:text-sm text-slate-200 mb-5 flex items-start gap-3">
+                                <i class="fa-solid fa-terminal text-brand-cyan mt-0.5"></i>
+                                <div>
+                                    <span class="font-bold text-white block">Ready for Sequence Input!</span>
+                                    <span class="text-slate-400">Type a number (1–9) below or press a keypad button to start climbing.</span>
+                                </div>
+                            </div>
+
+                            <!-- Direct Number Input Box -->
+                            <form id="custom-number-form" class="mb-4">
+                                <label for="custom-num-input" class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-400 mb-1.5">
+                                    Type Any Number &amp; Press Enter
+                                </label>
+                                <div class="flex gap-2">
+                                    <input type="number" id="custom-num-input" min="1" max="99" placeholder="e.g. 8, then 5, then 2..."
+                                           class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-slate-700 focus:border-brand-cyan focus:outline-none font-mono font-bold text-base text-white">
+                                    <button type="submit"
+                                            class="px-5 py-3 rounded-xl bg-brand-cyan hover:bg-cyan-400 text-slate-950 font-extrabold text-sm shrink-0 transition-all cursor-pointer">
+                                        Send
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Quick 1-9 Arcade Number Pad -->
+                            <div class="mb-5">
+                                <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-2">
+                                    <span>Quick Number Pad</span>
+                                    <span id="prev-num-indicator" class="text-brand-amber font-bold">Prev #: None</span>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2" id="keypad-grid">
+                                    <!-- Buttons 1-9 injected cleanly via JS for dynamic smaller/larger color hints -->
+                                </div>
+                            </div>
+
+                            <!-- Sequence History Log -->
+                            <div>
+                                <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-2">
+                                    <span>Typed Sequence &amp; Clone Actions</span>
+                                    <span id="line-count-badge" class="text-brand-purple font-bold">Lines: 1</span>
+                                </div>
+                                <div id="history-log" class="h-28 overflow-y-auto p-3 rounded-2xl bg-brand-dark border border-slate-800 flex flex-wrap content-start gap-2">
+                                    <span class="text-xs text-slate-500 italic">Your typed numbers will appear here in order...</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Launch CTA inside Arcade Panel -->
+                        <div class="pt-4 border-t border-brand-border">
+                            <a href="https://scoolcode.com/ide/6b0abb2bf31a91b8293d5a91?origin=https%3A%2F%2Fmy.logiscool.com%2Fapp%2Fproject%2F6b0abb2bf31a91b8293d5a91"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-brand-lime to-emerald-400 hover:from-lime-300 hover:to-emerald-300 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-brand-lime/20 transition-all">
+                                <i class="fa-solid fa-rocket"></i>
+                                <span>Launch Full Game in Scoolcode IDE</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 sm:py-20 bg-slate-950/70 border-y border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono font-bold uppercase tracking-widest text-brand-cyan">How It Works</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2 mb-3">
+                    Master the Clone Path Mechanics
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Every number you enter controls how your character ("the bad") spawns clones, climbs upward, and branches left toward the apple.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Rule 1 -->
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6 hover:border-brand-cyan/60 transition-all">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-cyan/15 text-brand-cyan flex items-center justify-center font-mono font-extrabold text-lg mb-4">
+                        01
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Type Numbers in Order</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Enter a sequence of numbers step by step. Each number triggers the next step in your character's upward climb.
+                    </p>
+                </div>
+
+                <!-- Rule 2 -->
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6 hover:border-brand-purple/60 transition-all">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-purple/15 text-brand-purple flex items-center justify-center font-mono font-extrabold text-lg mb-4">
+                        02
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Move Up &amp; Spawn Clones</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        As the character moves upward, it leaves behind clones at every position, building a glowing vertical path across the grid.
+                    </p>
+                </div>
+
+                <!-- Rule 3 -->
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6 hover:border-brand-amber/60 transition-all">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-amber/15 text-brand-amber flex items-center justify-center font-mono font-extrabold text-lg mb-4">
+                        03
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Smaller # = Left &amp; New Line</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        To move more to the left, enter a number <strong class="text-brand-amber">smaller than the one you just entered</strong>! It shifts left and creates another line upward to reach the apple.
+                    </p>
+                </div>
+
+                <!-- Rule 4 -->
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6 hover:border-brand-lime/60 transition-all">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-lime/15 text-brand-lime flex items-center justify-center font-mono font-extrabold text-lg mb-4">
+                        04
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Reach Apple (+100 Pts)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Guide your clone line directly into the apple at the top of the screen to score <strong class="text-brand-lime">+100 points</strong> and clear the stage!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coding Concepts Section -->
+    <section id="coding-logic" class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono font-bold uppercase tracking-widest text-brand-purple">Built in Logiscool Scoolcode</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2 mb-3">
+                    Coding Logic Behind the Game
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6">
+                    <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-clone"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white mb-2">Actor Cloning</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Uses Scoolcode's clone generation blocks so every step leaves a persistent copy of the sprite along the active vertical column.
+                    </p>
+                </div>
+
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-code-compare"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white mb-2">Number Comparison</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Stores the previous input in a variable and checks <code class="text-brand-cyan bg-brand-dark px-1.5 py-0.5 rounded font-mono text-xs">newNum &lt; prevNum</code> to shift left and start a new climb line.
+                    </p>
+                </div>
+
+                <div class="rounded-3xl bg-brand-card border border-brand-border p-6">
+                    <div class="w-11 h-11 rounded-2xl bg-lime-500/15 text-lime-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white mb-2">Collision &amp; Scoring</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Detects when the climbing clone touches the apple actor and increases the score counter by <strong class="text-brand-lime">+100</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-brand-border py-8 bg-brand-dark text-xs sm:text-sm text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>
+                <strong class="text-white">Clone Path: Apple Quest</strong> • Created in Logiscool Scoolcode
+            </p>
+            <a href="https://scoolcode.com/ide/6b0abb2bf31a91b8293d5a91?origin=https%3A%2F%2Fmy.logiscool.com%2Fapp%2Fproject%2F6b0abb2bf31a91b8293d5a91"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-brand-lime hover:text-lime-300 font-bold transition-colors">
+                <span>Launch Project on Scoolcode</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Full Playable Game Simulator Engine -->
+    <script>
+        // ==========================================
+        // 1. WEB AUDIO API RETRO ARCADE SYNTH
+        // ==========================================
+        let soundEnabled = true;
+        let audioCtx = null;
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                if (AudioContext) audioCtx = new AudioContext();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playTone(freq, type = 'sine', duration = 0.12, gainVal = 0.12) {
+            if (!soundEnabled) return;
+            try {
+                initAudio();
+                if (!audioCtx) return;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(gainVal, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) {}
+        }
+
+        function playStepSound(actionType) {
+            if (actionType === 'left-branch') {
+                playTone(520, 'triangle', 0.11, 0.14);
+                setTimeout(() => playTone(680, 'triangle', 0.13, 0.14), 60);
+            } else if (actionType === 'right-branch') {
+                playTone(440, 'sine', 0.11, 0.12);
+                setTimeout(() => playTone(550, 'sine', 0.13, 0.12), 60);
+            } else {
+                playTone(390, 'sine', 0.12, 0.12);
+            }
+        }
+
+        function playWinSound() {
+            const notes = [523.25, 659.25, 783.99, 1046.50];
+            notes.forEach((n, i) => {
+                setTimeout(() => playTone(n, 'triangle', 0.22, 0.16), i * 85);
+            });
+        }
+
+        function playFailSound() {
+            playTone(240, 'sawtooth', 0.18, 0.1);
+            setTimeout(() => playTone(180, 'sawtooth', 0.25, 0.1), 120);
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            const icon = document.getElementById('sound-icon');
+            icon.className = soundEnabled ? 'fa-solid fa-volume-high' : 'fa-solid fa-volume-xmark text-slate-500';
+            if (soundEnabled) playTone(600, 'sine', 0.08, 0.1);
+        }
+
+        // ==========================================
+        // 2. GAME LEVELS & GRID ARCHITECTURE
+        // ==========================================
+        // 7 Columns (0 = Far Left, 6 = Far Right), 7 Rows (6 = Bottom Start, 0 = Top Row)
+        const COLS = 7;
+        const ROWS = 7;
+
+        const LEVELS = [
+            {
+                name: 'LEVEL 1: CLASSIC APPLE REACH',
+                startCol: 4,
+                appleCol: 2,
+                appleRow: 1,
+                maxMoves: 8,
+                obstacles: [],
+                demoSeq: [8, 6, 4, 4, 4],
+                hint: 'Start at column 4. Enter two smaller numbers in a row to shift 2 columns left, then climb up!'
+            },
+            {
+                name: 'LEVEL 2: LEFT-BRANCH CHALLENGE',
+                startCol: 5,
+                appleCol: 1,
+                appleRow: 1,
+                maxMoves: 9,
+                obstacles: [{ col: 3, row: 3 }],
+                demoSeq: [9, 7, 5, 3, 1, 1],
+                hint: 'Apple is far left! Keep entering smaller numbers (e.g. 9 → 7 → 5 → 3 → 1) to create new left lines!'
+            },
+            {
+                name: 'LEVEL 3: MULTI-LINE MAZE',
+                startCol: 3,
+                appleCol: 2,
+                appleRow: 0,
+                maxMoves: 10,
+                obstacles: [
+                    { col: 2, row: 3 },
+                    { col: 3, row: 2 }
+                ],
+                demoSeq: [5, 7, 7, 7, 4, 2],
+                hint: 'Dodge the firewall blocks! Go right first with a larger number, climb past, then use smaller numbers to cut left!'
+            },
+            {
+                name: 'ENDLESS ARCADE MODE',
+                startCol: 4,
+                appleCol: 1,
+                appleRow: 1,
+                maxMoves: 10,
+                obstacles: [],
+                demoSeq: [8, 6, 4, 2, 2],
+                hint: 'Every apple adds +100 points and spawns a fresh apple target!'
+            }
+        ];
+
+        // ==========================================
+        // 3. GAME STATE & CANVAS ENGINE
+        // ==========================================
+        const canvas = document.getElementById('arcadeCanvas');
+        const ctx = canvas.getContext('2d');
+        const container = document.getElementById('canvas-container');
+
+        let currentLevelIdx = 0;
+        let score = 0;
+        let highScore = parseInt(localStorage.getItem('clonePathHighScore') || '0', 10);
+        let state = {
+            col: 4,
+            row: 6,
+            appleCol: 2,
+            appleRow: 1,
+            obstacles: [],
+            clones: [],       // { col, row, num, lineId, animScale }
+            segments: [],     // { fromCol, fromRow, toCol, toRow, isNewLine }
+            history: [],      // { num, action, lineId }
+            lineCount: 1,
+            movesLeft: 8,
+            status: 'playing' // 'playing' | 'won' | 'lost'
+        };
+
+        let particles = [];
+        let floatingTexts = [];
+        let demoInterval = null;
+        let animTime = 0;
+
+        // Initialize level state
+        function loadLevel(idx, keepScore = false) {
+            if (demoInterval) {
+                clearInterval(demoInterval);
+                demoInterval = null;
+            }
+            currentLevelIdx = idx;
+            const cfg = LEVELS[idx];
+
+            if (!keepScore) {
+                score = 0;
+            }
+
+            let startC = cfg.startCol;
+            let appC = cfg.appleCol;
+            let appR = cfg.appleRow;
+            let obs = JSON.parse(JSON.stringify(cfg.obstacles));
+
+            // Randomize Endless Mode
+            if (idx === 3) {
+                startC = 3 + Math.floor(Math.random() * 3); // 3, 4, or 5
+                appC = Math.floor(Math.random() * 4);       // 0, 1, 2, or 3
+                appR = Math.floor(Math.random() * 2);       // 0 or 1
+                obs = [];
+                if (Math.random() > 0.35) {
+                    const obCol = Math.min(COLS - 1, Math.max(0, appC + 1));
+                    obs.push({ col: obCol, row: 3 });
+                }
+            }
+
+            state = {
+                col: startC,
+                row: ROWS - 1,
+                appleCol: appC,
+                appleRow: appR,
+                obstacles: obs,
+                clones: [{ col: startC, row: ROWS - 1, num: 'START', lineId: 1, animScale: 1 }],
+                segments: [],
+                history: [],
+                lineCount: 1,
+                movesLeft: cfg.maxMoves,
+                status: 'playing'
+            };
+
+            document.getElementById('win-modal').classList.add('hidden');
+            document.getElementById('fail-modal').classList.add('hidden');
+            updateLevelPills();
+            updateHUD();
+            renderKeypad();
+            renderHistory();
+            setStatusBanner('info', cfg.name, cfg.hint);
+        }
+
+        function selectLevel(idx) {
+            loadLevel(idx, false);
+        }
+
+        function resetCurrentLevel() {
+            loadLevel(currentLevelIdx, currentLevelIdx === 3);
+        }
+
+        function nextLevel() {
+            if (currentLevelIdx === 3) {
+                loadLevel(3, true);
+            } else {
+                const nextIdx = (currentLevelIdx + 1) % LEVELS.length;
+                loadLevel(nextIdx, true);
+            }
+        }
+
+        // Core game mechanic: Process a typed number
+        function processNumber(num) {
+            if (state.status !== 'playing') return;
+            if (isNaN(num) || num < 0 || num > 999) return;
+
+            const prevEntry = state.history.length > 0 ? state.history[state.history.length - 1] : null;
+            const prevCol = state.col;
+            const prevRow = state.row;
+
+            let nextCol = state.col;
+            let nextRow = state.row - 1; // Always climbs upward
+            let action = 'up';
+            let isNewLine = false;
+
+            if (!prevEntry) {
+                // First number entered: climbs straight up & spawns clone
+                action = 'up';
+            } else if (num < prevEntry.num) {
+                // SMALLER NUMBER -> Shifts Left AND starts a new vertical clone line!
+                nextCol = Math.max(0, state.col - 1);
+                action = 'left-branch';
+                isNewLine = true;
+                state.lineCount += 1;
+            } else if (num > prevEntry.num) {
+                // LARGER NUMBER -> Shifts Right AND starts a new vertical clone line!
+                nextCol = Math.min(COLS - 1, state.col + 1);
+                action = 'right-branch';
+                isNewLine = true;
+                state.lineCount += 1;
+            } else {
+                // EQUAL NUMBER -> Continues straight up along the current clone line
+                action = 'up';
+            }
+
+            state.movesLeft -= 1;
+
+            // Record segment & clone
+            state.segments.push({
+                fromCol: prevCol,
+                fromRow: prevRow,
+                toCol: nextCol,
+                toRow: nextRow,
+                isNewLine: isNewLine
+            });
+
+            state.col = nextCol;
+            state.row = nextRow;
+            state.clones.push({
+                col: nextCol,
+                row: nextRow,
+                num: num,
+                lineId: state.lineCount,
+                animScale: 0.2
+            });
+
+            state.history.push({
+                num: num,
+                action: action,
+                lineId: state.lineCount
+            });
+
+            // Spawn step particles
+            const cellCenter = gridToPixel(nextCol, nextRow);
+            spawnBurst(cellCenter.x, cellCenter.y, isNewLine ? '#F59E0B' : '#06B6D4', 10);
+
+            // Check Obstacle Collision
+            const hitObstacle = state.obstacles.some(o => o.col === nextCol && o.row === nextRow);
+            if (hitObstacle) {
+                state.status = 'lost';
+                playFailSound();
+                document.getElementById('fail-reason').textContent = 'Your clone line ran into a firewall obstacle! Use smaller numbers to branch left around it.';
+                document.getElementById('fail-modal').classList.remove('hidden');
+                updateHUD();
+                renderHistory();
+                return;
+            }
+
+            // Check Apple Capture (+100 Points!)
+            if (nextCol === state.appleCol && nextRow === state.appleRow) {
+                state.status = 'won';
+                score += 100;
+                if (score > highScore) {
+                    highScore = score;
+                    localStorage.setItem('clonePathHighScore', String(highScore));
+                }
+                playWinSound();
+                spawnBurst(cellCenter.x, cellCenter.y, '#84CC16', 36);
+                spawnBurst(cellCenter.x, cellCenter.y, '#F43F5E', 24);
+                floatingTexts.push({
+                    x: cellCenter.x,
+                    y: cellCenter.y - 10,
+                    text: '+100!',
+                    alpha: 1,
+                    vy: -1.4
+                });
+
+                document.getElementById('win-summary').textContent =
+                    `Captured the apple in ${state.history.length} numbers using ${state.lineCount} clone line${state.lineCount > 1 ? 's' : ''}!`;
+                setTimeout(() => {
+                    if (state.status === 'won') {
+                        document.getElementById('win-modal').classList.remove('hidden');
+                    }
+                }, 480);
+
+                updateHUD();
+                renderKeypad();
+                renderHistory();
+                return;
+            }
+
+            // Check Top Boundary or Out of Moves
+            if (nextRow <= 0 || state.movesLeft <= 0) {
+                state.status = 'lost';
+                playFailSound();
+                document.getElementById('fail-reason').textContent =
+                    nextRow <= 0
+                        ? 'You reached the top row without hitting the apple! Enter smaller numbers earlier to steer left into the apple column.'
+                        : 'Out of moves! Reset and guide your clone line directly into the apple.';
+                document.getElementById('fail-modal').classList.remove('hidden');
+                updateHUD();
+                renderHistory();
+                return;
+            }
+
+            // Play movement feedback
+            playStepSound(action);
+            if (action === 'left-branch') {
+                setStatusBanner('left', `Typed ${num} (< ${prevEntry.num}) — Steered Left & Started Line #${state.lineCount}!`,
+                    `Clone spawned at Col ${nextCol + 1}, Row ${ROWS - nextRow}.`);
+            } else if (action === 'right-branch') {
+                setStatusBanner('right', `Typed ${num} (> ${prevEntry.num}) — Shifted Right & Started Line #${state.lineCount}!`,
+                    `Clone spawned at Col ${nextCol + 1}, Row ${ROWS - nextRow}.`);
+            } else {
+                setStatusBanner('up', `Typed ${num} — Moved Up & Spawned Clone!`,
+                    `Enter a smaller number than ${num} to move left toward the apple.`);
+            }
+
+            updateHUD();
+            renderKeypad();
+            renderHistory();
+        }
+
+        // Auto-Demo / Hint Solver
+        function runAutoDemo() {
+            const targetLevel = currentLevelIdx;
+            loadLevel(targetLevel, targetLevel === 3);
+            const seq = [...LEVELS[targetLevel].demoSeq];
+
+            // For Endless mode, dynamically compute a winning sequence
+            if (targetLevel === 3) {
+                seq.length = 0;
+                let simCol = state.col;
+                let simRow = state.row;
+                let currentVal = 9;
+                while (simRow > state.appleRow && seq.length < 9) {
+                    if (simCol > state.appleCol) {
+                        currentVal = Math.max(1, currentVal - 1);
+                        simCol--;
+                    } else if (simCol < state.appleCol) {
+                        currentVal = currentVal + 1;
+                        simCol++;
+                    }
+                    seq.push(currentVal);
+                    simRow--;
+                }
+            }
+
+            let step = 0;
+            demoInterval = setInterval(() => {
+                if (step >= seq.length || state.status !== 'playing') {
+                    clearInterval(demoInterval);
+                    demoInterval = null;
+                    return;
+                }
+                processNumber(seq[step]);
+                step++;
+            }, 460);
+        }
+
+        // ==========================================
+        // 4. UI & HUD RENDERING HELPERS
+        // ==========================================
+        function updateHUD() {
+            document.getElementById('hud-score').textContent = score;
+            document.getElementById('hud-highscore').textContent = highScore;
+            document.getElementById('hud-clones').textContent = state.clones.length;
+            document.getElementById('level-title-badge').textContent = LEVELS[currentLevelIdx].name;
+            document.getElementById('moves-left-badge').textContent = `Moves Left: ${state.movesLeft}`;
+            document.getElementById('line-count-badge').textContent = `Lines: ${state.lineCount}`;
+
+            const prev = state.history.length > 0 ? state.history[state.history.length - 1].num : null;
+            document.getElementById('prev-num-indicator').textContent = prev !== null ? `Prev #: ${prev}` : 'Prev #: None';
+        }
+
+        function updateLevelPills() {
+            document.querySelectorAll('.lvl-btn').forEach((btn, idx) => {
+                if (idx === currentLevelIdx) {
+                    btn.className = 'lvl-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-brand-cyan text-slate-950 shadow transition-all cursor-pointer';
+                } else {
+                    btn.className = 'lvl-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all cursor-pointer';
+                }
+            });
+        }
+
+        function setStatusBanner(type, title, desc) {
+            const banner = document.getElementById('status-banner');
+            let iconHtml = '<i class="fa-solid fa-terminal text-brand-cyan mt-0.5"></i>';
+            if (type === 'left') iconHtml = '<i class="fa-solid fa-arrow-trend-up text-brand-amber mt-0.5"></i>';
+            if (type === 'right') iconHtml = '<i class="fa-solid fa-code-branch text-brand-purple mt-0.5"></i>';
+
+            banner.innerHTML = `
+                ${iconHtml}
+                <div>
+                    <span class="font-bold text-white block">${title}</span>
+                    <span class="text-slate-400">${desc}</span>
+                </div>
+            `;
+        }
+
+        // Render interactive 1-9 keypad with color indicators showing which numbers steer Left (< Prev)
+        function renderKeypad() {
+            const grid = document.getElementById('keypad-grid');
+            const prev = state.history.length > 0 ? state.history[state.history.length - 1].num : null;
+
+            let html = '';
+            for (let n = 1; n <= 9; n++) {
+                let subLabel = 'Climb ↑';
+                let borderClass = 'border-slate-700 hover:border-brand-cyan text-white';
+
+                if (prev !== null) {
+                    if (n < prev) {
+                        subLabel = '← Left Line';
+                        borderClass = 'border-brand-amber/60 bg-brand-amber/10 hover:bg-brand-amber/20 text-brand-amber';
+                    } else if (n > prev) {
+                        subLabel = 'Right Line →';
+                        borderClass = 'border-brand-purple/50 bg-brand-purple/10 hover:bg-brand-purple/20 text-purple-300';
+                    } else {
+                        subLabel = 'Same Line ↑';
+                        borderClass = 'border-brand-cyan/50 bg-brand-cyan/10 hover:bg-brand-cyan/20 text-brand-cyan';
+                    }
+                }
+
+                html += `
+                    <button type="button" onclick="processNumber(${n})"
+                            class="py-2.5 px-2 rounded-xl bg-brand-dark border ${borderClass} flex flex-col items-center justify-center transition-all active:scale-95 cursor-pointer">
+                        <span class="font-mono font-extrabold text-base leading-none">${n}</span>
+                        <span class="text-[10px] font-semibold mt-1 opacity-90">${subLabel}</span>
+                    </button>
+                `;
+            }
+            grid.innerHTML = html;
+        }
+
+        function renderHistory() {
+            const log = document.getElementById('history-log');
+            if (state.history.length === 0) {
+                log.innerHTML = `<span class="text-xs text-slate-500 italic">Your typed numbers will appear here in order...</span>`;
+                return;
+            }
+
+            log.innerHTML = state.history.map((item, idx) => {
+                let badge = '↑';
+                let style = 'border-brand-cyan/40 text-brand-cyan';
+                if (item.action === 'left-branch') {
+                    badge = `↖ Line ${item.lineId}`;
+                    style = 'border-brand-amber/50 text-brand-amber bg-brand-amber/10';
+                } else if (item.action === 'right-branch') {
+                    badge = `↗ Line ${item.lineId}`;
+                    style = 'border-brand-purple/50 text-purple-300 bg-brand-purple/10';
+                }
+                return `
+                    <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border ${style} font-mono text-xs font-bold">
+                        <span class="text-slate-500 text-[10px]">#${idx + 1}</span>
+                        <span class="text-white">${item.num}</span>
+                        <span class="text-[10px]">${badge}</span>
+                    </div>
+                `;
+            }).join('');
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Form & Keyboard listeners
+        document.getElementById('custom-number-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const inp = document.getElementById('custom-num-input');
+            const val = parseInt(inp.value, 10);
+            if (!isNaN(val)) {
+                processNumber(val);
+                inp.value = '';
+                inp.focus();
+            }
+        });
+
+        window.addEventListener('keydown', (e) => {
+            if (document.activeElement.tagName === 'INPUT') return;
+            if (e.key >= '1' && e.key <= '9') {
+                processNumber(parseInt(e.key, 10));
+            }
+        });
+
+        // ==========================================
+        // 5. HTML5 CANVAS RENDER LOOP (60 FPS)
+        // ==========================================
+        function resizeCanvas() {
+            const rect = container.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+        }
+
+        function gridToPixel(col, row) {
+            const padX = 42;
+            const padY = 34;
+            const usableW = canvas.width - padX * 2;
+            const usableH = canvas.height - padY * 2;
+            const cellW = usableW / (COLS - 1);
+            const cellH = usableH / (ROWS - 1);
+            return {
+                x: padX + col * cellW,
+                y: padY + row * cellH
+            };
+        }
+
+        function spawnBurst(x, y, color, count = 12) {
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 * i) / count + Math.random() * 0.4;
+                const speed = 1.2 + Math.random() * 3.2;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    life: 1,
+                    color,
+                    size: 2.5 + Math.random() * 3
+                });
+            }
+        }
+
+        function animateLoop() {
+            animTime += 0.04;
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // 1. Draw Grid Nodes & Column Guides
+            for (let c = 0; c < COLS; c++) {
+                const topPt = gridToPixel(c, 0);
+                const botPt = gridToPixel(c, ROWS - 1);
+
+                // Vertical lane guide
+                ctx.strokeStyle = c === state.appleCol ? 'rgba(244, 63, 94, 0.16)' : 'rgba(148, 163, 184, 0.08)';
+                ctx.lineWidth = c === state.appleCol ? 2 : 1;
+                ctx.beginPath();
+                ctx.moveTo(topPt.x, topPt.y);
+                ctx.lineTo(botPt.x, botPt.y);
+                ctx.stroke();
+
+                // Column labels at bottom
+                ctx.fillStyle = c === state.appleCol ? '#FB7185' : '#475569';
+                ctx.font = 'bold 10px JetBrains Mono, monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText(`C${c + 1}`, botPt.x, botPt.y + 20);
+
+                // Grid intersection dots
+                for (let r = 0; r < ROWS; r++) {
+                    const pt = gridToPixel(c, r);
+                    ctx.fillStyle = 'rgba(148, 163, 184, 0.18)';
+                    ctx.beginPath();
+                    ctx.arc(pt.x, pt.y, 2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            // 2. Draw Obstacles (Levels 2 & 3)
+            state.obstacles.forEach(obs => {
+                const pt = gridToPixel(obs.col, obs.row);
+                ctx.fillStyle = 'rgba(244, 63, 94, 0.2)';
+                ctx.strokeStyle = '#F43F5E';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.roundRect(pt.x - 16, pt.y - 16, 32, 32, 8);
+                ctx.fill();
+                ctx.stroke();
+
+                ctx.fillStyle = '#FDA4AF';
+                ctx.font = 'bold 12px Inter, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('✕', pt.x, pt.y);
+            });
+
+            // 3. Draw Target Apple with Pulsing Halo
+            const applePt = gridToPixel(state.appleCol, state.appleRow);
+            const pulseR = 24 + Math.sin(animTime * 2) * 5;
+            const grad = ctx.createRadialGradient(applePt.x, applePt.y, 4, applePt.x, applePt.y, pulseR);
+            grad.addColorStop(0, 'rgba(244, 63, 94, 0.55)');
+            grad.addColorStop(1, 'rgba(244, 63, 94, 0)');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(applePt.x, applePt.y, pulseR, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.font = '28px Inter, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('🍎', applePt.x, applePt.y);
+
+            // 4. Draw Clone Line Segments
+            state.segments.forEach(seg => {
+                const p1 = gridToPixel(seg.fromCol, seg.fromRow);
+                const p2 = gridToPixel(seg.toCol, seg.toRow);
+
+                ctx.save();
+                if (seg.isNewLine) {
+                    // Highlight diagonal branch to a new vertical line
+                    ctx.strokeStyle = '#F59E0B';
+                    ctx.lineWidth = 3.5;
+                    ctx.setLineDash([6, 4]);
+                } else {
+                    // Solid glowing vertical clone line
+                    ctx.strokeStyle = '#06B6D4';
+                    ctx.lineWidth = 4.5;
+                }
+                ctx.lineCap = 'round';
+                ctx.beginPath();
+                ctx.moveTo(p1.x, p1.y);
+                ctx.lineTo(p2.x, p2.y);
+                ctx.stroke();
+                ctx.restore();
+            });
+
+            // 5. Draw Spawned Clones & Active Character Head ("The Bad")
+            state.clones.forEach((clone, idx) => {
+                if (clone.animScale < 1) {
+                    clone.animScale = Math.min(1, clone.animScale + 0.12);
+                }
+                const pt = gridToPixel(clone.col, clone.row);
+                const isHead = idx === state.clones.length - 1;
+                const radius = (isHead ? 15 : 11) * clone.animScale;
+
+                // Outer glow
+                ctx.beginPath();
+                ctx.arc(pt.x, pt.y, radius + 5, 0, Math.PI * 2);
+                ctx.fillStyle = isHead ? 'rgba(132, 204, 22, 0.28)' : 'rgba(6, 182, 212, 0.22)';
+                ctx.fill();
+
+                // Body circle
+                ctx.beginPath();
+                ctx.arc(pt.x, pt.y, radius, 0, Math.PI * 2);
+                ctx.fillStyle = isHead ? '#84CC16' : '#06B6D4';
+                ctx.fill();
+
+                // Number inside clone
+                ctx.fillStyle = '#070B14';
+                ctx.font = `bold ${isHead ? 11 : 10}px JetBrains Mono, monospace`;
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(clone.num === 'START' ? '●' : clone.num, pt.x, pt.y);
+
+                // Cute eyes / badge on active head
+                if (isHead) {
+                    ctx.fillStyle = '#ECFCCB';
+                    ctx.font = 'bold 9px JetBrains Mono, monospace';
+                    ctx.fillText('BAD', pt.x, pt.y - 21);
+                }
+            });
+
+            // 6. Update & Draw Particles
+            particles = particles.filter(p => p.life > 0);
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.life -= 0.03;
+                ctx.globalAlpha = Math.max(0, p.life);
+                ctx.fillStyle = p.color;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+            });
+            ctx.globalAlpha = 1;
+
+            // 7. Floating +100 Score Popups
+            floatingTexts = floatingTexts.filter(ft => ft.alpha > 0);
+            floatingTexts.forEach(ft => {
+                ft.y += ft.vy;
+                ft.alpha -= 0.018;
+                ctx.globalAlpha = Math.max(0, ft.alpha);
+                ctx.fillStyle = '#84CC16';
+                ctx.font = 'extrabold 20px JetBrains Mono, monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText(ft.text, ft.x, ft.y);
+            });
+            ctx.globalAlpha = 1;
+
+            requestAnimationFrame(animateLoop);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        window.onload = function () {
+            resizeCanvas();
+            loadLevel(0, false);
+            animateLoop();
+        };
+    </script>
+</body>
+</html>
